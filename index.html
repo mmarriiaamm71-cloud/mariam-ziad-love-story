@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8dce3">
+<title>Mariam &amp; Ziad — Our Little Story</title>
+<style>
+:root{--rose:#a94f68;--deep:#71394b;--pink:#f8dce3;--blush:#fff4f2;--gold:#c49a68;--ink:#6c4c50;--paper:#fffaf7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(145deg,#fff8f4,#f9e1e5 55%,#f6d4dc);color:var(--ink);font-family:Georgia,'Times New Roman',serif}button{font:inherit;cursor:pointer}.page{width:min(100% - 28px,760px);margin:28px auto 60px}.hero{min-height:calc(100svh - 56px);display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;border:1px solid #e8c8bd;border-radius:34px;background:radial-gradient(ellipse at 50% 28%,#fffaf4 0,#ffede8 52%,#f8d7d3 100%);box-shadow:0 24px 70px #a66d6d24;padding:36px 22px}.tiny{letter-spacing:.22em;text-transform:uppercase;font:11px Arial,sans-serif;color:#b27c7c}.hero h1{font-size:clamp(35px,8vw,58px);line-height:1.08;color:var(--deep);font-weight:normal;margin:12px 0}.hero p{font:15px/1.7 Arial,sans-serif;color:#98777a;margin:0 auto 24px;max-width:360px}.heart{color:#c58d73}.envelope-wrap{width:min(100%,440px);margin:22px auto 12px;perspective:1000px}.envelope{height:250px;position:relative;background:linear-gradient(160deg,#fff8ee,#f8dcbf);border:1px solid #d8b68f;border-radius:12px;box-shadow:0 18px 35px #9b596022;overflow:hidden;cursor:pointer;outline:none}.env-back{position:absolute;inset:0;background:linear-gradient(145deg,#fff9f1,#f7dfc6)}.env-letter{position:absolute;left:9%;width:82%;height:78%;bottom:5%;background:#fffaf5;border:1px solid #e7d2c0;border-radius:8px;display:grid;place-items:center;padding:20px;transition:transform .9s ease;z-index:2}.env-letter span{font-size:22px;color:#a75a6b}.env-flap{position:absolute;inset:0 0 auto;height:58%;background:#fbe8d5;clip-path:polygon(0 0,100% 0,50% 100%);border-bottom:1px solid #d8b68f;transform-origin:top;transition:transform .8s ease;z-index:4}.env-front{position:absolute;inset:0;background:linear-gradient(35deg,transparent 49.7%,#d8b68f 50%,transparent 50.4%),linear-gradient(-35deg,transparent 49.7%,#d8b68f 50%,transparent 50.4%);z-index:3;pointer-events:none}.seal{position:absolute;z-index:5;left:50%;top:55%;transform:translate(-50%,-50%);width:86px;height:86px;border-radius:50%;display:grid;place-items:center;color:#ffe9d9;background:radial-gradient(circle at 35% 30%,#c66f7f,#8e354e 72%);border:4px double #e4a2a1;box-shadow:0 6px 15px #6b2b4038;font-size:18px;transition:opacity .3s,transform .5s}.envelope.open .env-flap{transform:rotateX(180deg);z-index:1}.envelope.open .env-letter{transform:translateY(-72px)}.envelope.open .seal{opacity:0;transform:translate(-50%,-50%) scale(.6)}.open-hint{font:12px Arial,sans-serif;letter-spacing:.08em;color:#a17a79;margin-top:16px}.round-btn{border:1px solid #e6c8bd;background:#fffaf4;color:var(--deep);border-radius:99px;padding:13px 23px;box-shadow:0 8px 20px #9b596018;margin-top:18px}.round-btn:hover{background:#fff}.content{display:none;padding:34px 22px 44px;border:1px solid #e8c8bd;border-radius:30px;background:#fff8f3eF;box-shadow:0 24px 70px #a66d6d20;margin-top:20px}.content.visible{display:block;animation:rise .8s ease}@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}.section{text-align:center;margin:0 auto 42px}.section h2{font-weight:normal;color:var(--deep);font-size:clamp(27px,6vw,38px);margin:7px 0 10px}.section .sub{font:14px/1.7 Arial,sans-serif;color:#98777a}.divider{color:#c99b78;letter-spacing:.45em;margin:18px 0}.timeline{max-width:550px;margin:0 auto;position:relative}.timeline:before{content:"";position:absolute;left:17px;top:8px;bottom:8px;width:1px;background:#dfb8ad}.memory{position:relative;padding:0 0 28px 52px}.memory:before{content:"♥";position:absolute;left:8px;top:0;color:#bd7884;background:#fff8f3;padding:3px;font-size:17px}.memory h3{font-weight:normal;color:#914d60;font-size:22px;margin:0 0 7px}.memory p{font:14px/1.7 Arial,sans-serif;margin:0;color:#927579}.photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}.photo{min-height:175px;border:1px solid #e8c9c0;border-radius:15px;background:linear-gradient(145deg,#f9e1e3,#fff3e9);display:grid;place-items:center;text-align:center;padding:15px;color:#a46c78;font:13px/1.5 Arial,sans-serif;overflow:hidden}.photo img{width:100%;height:100%;min-height:175px;object-fit:cover;display:block}.photo span{display:block;font-size:26px;margin-bottom:7px}.letter{max-width:560px;margin:auto;background:#fffaf5;border:1px solid #e8d4c6;border-radius:18px;padding:28px 23px;text-align:center;box-shadow:0 10px 30px #a66d6d10}.letter p{font:15px/1.9 Arial,sans-serif;color:#80666a}.letter .sign{font-size:25px;color:#a34e67;margin-top:20px}.music{position:fixed;right:16px;bottom:16px;z-index:20;border:1px solid #e4c2c1;background:#fffaf4;color:#8c455b;border-radius:99px;padding:12px 17px;box-shadow:0 8px 24px #71394b24;font:13px Arial,sans-serif}.music:disabled{opacity:.6;cursor:not-allowed}.foot{text-align:center;font:11px Arial,sans-serif;color:#b28c8b;margin-top:26px}.small-note{font:12px/1.6 Arial,sans-serif;color:#a18483;text-align:center;margin-top:10px}
+@media(max-width:480px){.page{width:min(100% - 18px,760px);margin:9px auto 40px}.hero{min-height:calc(100svh - 18px);border-radius:25px;padding:28px 16px}.envelope{height:215px}.content{padding:28px 16px 35px;border-radius:24px}.photo-grid{gap:9px}.photo{min-height:145px}.photo img{min-height:145px}}
+</style>
+</head>
+<body>
+<main class="page">
+  <section class="hero" id="cover">
+    <div>
+      <div class="tiny">A little story called us</div>
+      <h1>Mariam <span class="heart">&amp;</span> Ziad</h1>
+      <p>Some of the loveliest memories are the little moments that become our story.</p>
+      <div class="envelope-wrap">
+        <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open our story">
+          <div class="env-back"></div>
+          <div class="env-letter"><span>Our story begins with you and me.</span></div>
+          <div class="env-flap"></div><div class="env-front"></div>
+          <div class="seal">M <span class="heart">♥</span> Z</div>
+        </div>
+      </div>
+      <div class="open-hint">TAP THE ENVELOPE TO OPEN</div>
+      <button class="round-btn" id="openBtn">Open our story <span class="heart">♥</span></button>
+    </div>
+  </section>
+
+  <section class="content" id="story">
+    <div class="section">
+      <div class="tiny">Mariam &amp; Ziad</div>
+      <h2>Our Little Timeline</h2>
+      <p class="sub">A few moments, a thousand feelings.</p>
+      <div class="divider">♡ ───── ♡</div>
+    </div>
+    <div class="timeline">
+      <article class="memory"><h3>The First Hello</h3><p>Every beautiful story has a beginning. This was ours.</p></article>
+      <article class="memory"><h3>Our First Meeting</h3><p>A moment that became a memory worth keeping.</p></article>
+      <article class="memory"><h3>Our First Date</h3><p>A day filled with little details we never want to forget.</p></article>
+      <article class="memory"><h3>The First Flowers</h3><p>A sweet little surprise, saved forever in our hearts.</p></article>
+    </div>
+    <div class="section" style="margin-top:12px">
+      <div class="divider">♡ ───── ♡</div>
+      <h2>Our Memory Lane</h2>
+      <p class="sub">Little snapshots of our favorite days.</p>
+      <div class="photo-grid">
+        <div class="photo"><div><span>♡</span>Our first picture<br><small>Add your photo here</small></div></div>
+        <div class="photo"><div><span>✿</span>A favorite day<br><small>Add your photo here</small></div></div>
+        <div class="photo"><div><span>♡</span>A little adventure<br><small>Add your photo here</small></div></div>
+        <div class="photo"><div><span>✧</span>A moment to remember<br><small>Add your photo here</small></div></div>
+      </div>
+    </div>
+    <div class="section" style="margin-top:42px;margin-bottom:0">
+      <div class="divider">♡ ───── ♡</div>
+      <h2>A Little Letter for You</h2>
+      <div class="letter">
+        <p>Dear Ziad,</p>
+        <p>Thank you for being part of my days, my smiles, and all these little memories. I hope we keep collecting beautiful moments and turning them into stories we will tell for years.</p>
+        <p>Here's to our story, and to all the lovely chapters still waiting for us.</p>
+        <div class="sign">With love, Mariam ♡</div>
+      </div>
+    </div>
+    <div class="foot">MADE WITH LOVE · MARIAM &amp; ZIAD</div>
+  </section>
+</main>
+<audio id="ourSong" preload="none" loop src="music/our-song.mp3"></audio>
+<button class="music" id="musicBtn" title="Play our song">♫ Add our song</button>
+<input id="musicFile" type="file" accept="audio/*" hidden>
+<script>
+const envelope=document.getElementById('envelope');
+const story=document.getElementById('story');
+const openBtn=document.getElementById('openBtn');
+function openStory(){envelope.classList.add('open');openBtn.textContent='Our story is open ♥';setTimeout(()=>{story.classList.add('visible');story.scrollIntoView({behavior:'smooth',block:'start'});},550)}
+envelope.addEventListener('click',openStory);envelope.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openStory()}});openBtn.addEventListener('click',openStory);
+const musicBtn=document.getElementById('musicBtn'),musicFile=document.getElementById('musicFile'),audio=document.getElementById('ourSong');let localSong=null;
+musicBtn.addEventListener('click',async()=>{if(audio.paused){try{await audio.play();musicBtn.textContent='♫ Pause our song'}catch(e){if(!localSong){musicFile.click()}else{musicBtn.textContent='♫ Tap to play'}}}else{audio.pause();musicBtn.textContent='♫ Play our song'}});
+musicFile.addEventListener('change',()=>{const file=musicFile.files&&musicFile.files[0];if(!file)return;if(localSong)URL.revokeObjectURL(localSong);localSong=URL.createObjectURL(file);audio.src=localSong;audio.play().then(()=>musicBtn.textContent='♫ Pause our song').catch(()=>musicBtn.textContent='♫ Play our song')});
+audio.addEventListener('ended',()=>musicBtn.textContent='♫ Play our song');
+</script>
+</body>
+</html>
